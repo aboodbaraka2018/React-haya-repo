@@ -19,3 +19,33 @@ If you are developing a production application, we recommend using TypeScript wi
 # React-haya-repo
 React
 >>>>>>> 5865ac221583d54a2cbb7b92a6046aaf06e5cfbd
+
+# 📚 Course Management API (FastAPI)
+
+مشروع RESTful API متكامل لبناء وإدارة الكورسات باستخدام **FastAPI**، يتبع أفضل الممارسات في تقسيم الهيكلية (Modular Structure) ومعالجة الأخطاء.
+
+---
+
+## 🛠️ التقنيات المستخدمة (Technologies Used)
+
+* **Python 3.12+**
+* **FastAPI** - لبناء الـ Web API
+* **Pydantic** - للتحقق من صحة البيانات (Data Validation)
+* **Uvicorn** - خادم الـ ASGI لتشغيل التطبيق
+
+---
+
+## 📂 هيكلية المشروع (Project Structure)
+
+تم تقسيم المشروع إلى ملفات مخصصة لضمان سهولة القراءة والتعديل (Part 12):
+
+```text
+react-practice/
+│
+├── app/
+│   ├── main.py          # الملف الرئيسي لتشغيل FastAPI وتجميع الـ Routers
+│   ├── schemas.py       # نماذج Pydantic للتحقق من المدخلات والمخرجات
+│   └── routers/
+│       └── courses.py   # جميع المسارات (Endpoints) الخاصة بالكورسات
+│
+└── README.md
